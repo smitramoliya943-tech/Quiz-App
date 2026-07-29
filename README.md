@@ -1,164 +1,157 @@
-# 🌦️ WeatherInfo - Modern Weather App
+ 🎯 JavaScript Quiz Application
 
-A modern, responsive, and user-friendly **Weather Application** built using **HTML, CSS, and JavaScript**. This project fetches real-time weather information using the **WeatherAPI** and displays accurate weather details for any city around the world.
+> 🚀 A simple, responsive, and interactive Quiz Application built using **HTML**, **CSS**, and **JavaScript**. It allows users to answer multiple-choice questions with a countdown timer, navigate between questions, and view their final score.
 
 ---
 
-## 🚀 Features
+## 📌 Project Overview
 
-- 🌍 Search weather by city name
-- 🌡️ Real-time Temperature
-- 📍 City Name
-- 🕒 Local Date & Time
-- ☁️ Weather Condition
-- 💧 Humidity
-- 🌥️ Cloud Percentage
-- 💨 Wind Speed
-- 🎨 Dynamic Weather Icons
-- 🌄 Dynamic Background Based on Weather
-- 📱 Fully Responsive Design
-- ⚡ Fast API Integration
+This project is a JavaScript-based Quiz Application designed to test users' knowledge through multiple-choice questions. Each question has a **60-second timer**, and users can move using **Previous** and **Next** buttons before submitting their answers. At the end of the quiz, the application displays the total score along with the number of correct and wrong answers.
+
+---
+
+## ✨ Features
+
+- 📝 10 Multiple Choice Questions
+- ⏱️ 60 Seconds Timer for Every Question
+- ⏮️ Previous Question Navigation
+- ⏭️ Next Question Navigation
+- ✅ Submit Answer
+- 🎯 Automatic Score Calculation
+- 📊 Final Result Screen
+- 🚫 Disabled Previous Button on First Question
+- 🚫 Disabled Next Button on Last Question
+- 🎨 Clean & Responsive User Interface
+- ⚡ Fast and Lightweight
 
 ---
 
 ## 🛠️ Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript (ES6)
-- WeatherAPI
-- Font Awesome
+| Technology | Purpose |
+|------------|---------|
+| 🌐 HTML5 | Page Structure |
+| 🎨 CSS3 | Styling |
+| ⚙️ JavaScript | Quiz Logic & Functionality |
 
 ---
 
-## 📸 Screenshots
-
-Add your screenshots inside the **assets/screenshots** folder.
+## 📂 Project Structure
 
 ```
-assets/
-└── screenshots/
-    ├── home.png
-    ├── weather.png
-    └── search.png
+Quiz-Application/
+│
+├── 📄 index.html
+├── 🎨 style.css
+├── ⚙️ script.js
+└── 📘 README.md
 ```
+
+---
+
+## ⚙️ How It Works
+
+### 📍 Question Loading
+Questions are stored inside the `quizData` array. Each question contains:
+- ❓ Question
+- 📝 Four Options
+- ✅ Correct Answer
+
+### 📍 Timer
+- Every question starts with **01:00**.
+- If the timer reaches **00:00**, the question is automatically skipped.
+
+### 📍 Navigation
+Users can move between questions using:
+- ⏮️ Previous
+- ⏭️ Next
+
+### 📍 Submit
+When the **Submit** button is clicked:
+- ✔️ The selected answer is checked.
+- 📈 Score increases if the answer is correct.
+- ➡️ The next question loads automatically.
+
+### 📍 Result
+After completing all questions, the application displays:
+- 📚 Total Questions
+- ✅ Correct Answers
+- ❌ Wrong Answers
+- 🏆 Final Score
 
 ---
 
 ## 🎥 Project Demo
 
-Watch the complete project demonstration here:
+📺 **Watch the Complete Project Demo Here**
 
-👉 **Demo Video**
-
-Replace this link with your own video.
-
-```
-https://drive.google.com/file/d/YOUR_VIDEO_LINK/view?usp=sharing
-```
-
-Or upload your project video on GitHub and paste the link here.
+👉 **Demo Video:**  
+https://drive.google.com/file/d/11sva4mp4vL4cLzZBla445dSBwdEWuXkZ/view?usp=sharing
 
 ---
 
-## 📂 Folder Structure
+## 🚀 How to Run
 
-```
-WeatherInfo/
-│
-├── index.html
-├── style.css
-├── README.md
-│
-├── images/
-│   ├── sunny.jpg
-│   ├── cloudy.jpg
-│   ├── rain.jpg
-│   ├── snow.jpg
-│   ├── mist.jpg
-│   ├── thunder.jpg
-│   └── default.jpg
-│
-└── assets/
-    └── screenshots/
-```
-
----
-
-## ⚙️ Installation
-
-### Clone the Repository
+### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/smitramoliya943-tech/weather-app.git
+git clone https://github.com/smitramoliya943-tech/your-repository-name.git
 ```
 
-### Open the Project
+### 2️⃣ Open the Project
 
-1. Open the project in **Visual Studio Code**
-2. Install the **Live Server** Extension
-3. Right Click on **index.html**
-4. Click **Open with Live Server**
-5. Search any city and enjoy the live weather updates.
+Open the project folder in **Visual Studio Code**.
 
----
+### 3️⃣ Run the Project
 
-## 🌐 Weather API
+Open the **index.html** file in your browser.
 
-This project uses:
-
-**WeatherAPI**
-
-https://www.weatherapi.com/
+🎉 That's it! Your Quiz Application is ready to use.
 
 ---
 
-## ✨ Future Improvements
+## 📸 Screenshots
 
-- 📍 Current Location Weather
-- 🌅 Sunrise & Sunset
-- 🌙 Dark / Light Theme
-- 📅 7-Day Weather Forecast
-- ⏰ Hourly Forecast
-- 🌫️ Air Quality Index
-- 🌡️ Feels Like Temperature
-- 💨 UV Index
-- 🎬 Animated Weather Backgrounds
+### 🏠 Quiz Page
+
+> Add Screenshot Here
+
+### 🏆 Result Page
+
+> Add Screenshot Here
+
+---
+
+## 💡 Future Improvements
+
+- 🎲 Random Questions
+- 🔀 Shuffle Options
+- 📊 Progress Bar
+- 🌙 Dark Mode
+- 💾 Local Storage High Score
+- 👤 User Login
+- 📈 Performance Tracking
 
 ---
 
 ## 👨‍💻 Author
 
-**Smit Ramoliya**
+### **Smit Ramoliya**
 
-📧 Email: **smitramoliya943@gmail.com**
+💻 Frontend Developer
 
-🐙 GitHub: https://github.com/smitramoliya943-tech
-
----
-
-## ❤️ Thank You
-
-Thank you for taking the time to visit and explore this project!
-
-I truly appreciate your support and interest in my work. This project was created to enhance my frontend development skills and build a modern, responsive, and real-world weather application using HTML, CSS, JavaScript, and WeatherAPI.
-
-I hope this project helps you learn something new or inspires you to build your own amazing applications.
-
-If you enjoyed this project, please consider giving it a ⭐ on GitHub. Your support motivates me to create more useful and creative projects.
-
-Feel free to fork this repository, suggest improvements, or contribute to make it even better.
-
-Happy Coding! 🚀
+🔗 GitHub:  
+https://github.com/smitramoliya943-tech
 
 ---
 
-⭐ **If you like this project, don't forget to Star this repository!**
+## ⭐ Support
 
-Made with ❤️ by **Smit Ramoliya**
+If you like this project, please give it a **⭐ Star** on GitHub.
 
-📧 Email: **smitramoliya943@gmail.com**
+It motivates me to create more awesome projects.
 
-🐙 GitHub: https://github.com/smitramoliya943-tech
+---
 
-**Thank You & Have a Wonderful Day! 😊❤️**
+# ❤️ Thank You for Visiting My Repository ❤️
+
